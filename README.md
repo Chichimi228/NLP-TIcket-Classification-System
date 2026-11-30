@@ -12,7 +12,10 @@ The final model is based on `distilbert-base-uncased` and was fine-tuned for IT 
 
 ## 2. Dataset
 
-**Source:** [IT Service Topic Classification Data](https://huggingface.co/datasets/saketgarodia1/IT-service-topic-classification-data)
+The original dataset is balanced with augmented.csv 
+
+**original:**
+https://huggingface.co/datasets/saketgarodia1/IT-service-topic-classification-data
 
 **Dataset ID:** `saketgarodia1/IT-service-topic-classification-data`
 
@@ -75,6 +78,9 @@ The classification pipeline:
 3. Classification head.
 4. Softmax probability calculation.
 5. Predicted class selection.
+
+The trained model is uploaded and hosted on Hugging Face
+https://huggingface.co/chichimi/distilbert_ticket_classificator
 
 ### Model parameters
 
