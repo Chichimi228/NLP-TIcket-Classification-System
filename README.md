@@ -11,4 +11,8 @@ python app.py
 
 On Windows PowerShell activate with `venv\Scripts\Activate.ps1` instead. Open http://127.0.0.1:5000.
 
-The model is not bundled. The Human-in-the-loop tab is a UI preview only; no feedback is saved. Scores are uncalibrated softmax outputs.
+## Pretrained Model
+
+The fine-tuned DistilBERT model is hosted on Hugging Face.
+
+https://huggingface.co/chichimi/distilbert_ticket_classificator
