@@ -1,4 +1,4 @@
-# Ticket Flow — Technical Documentation
+# Ticket Flow - Technical Documentation
 
 ## 1. Overview
 
